@@ -1,0 +1,7 @@
+{
+  "id": "kit-paseo",
+  "name": "Kit for Paseo",
+  "requirements": {
+    "paseo": ">=0.21.1"
+  }
+}
