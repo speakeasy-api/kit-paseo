@@ -5,7 +5,7 @@ export default function contribute(server: PluginServerContext) {
   server.registerProvider({
     ...runAcpProvider({
       id: "kit-paseo",
-      label: "Kit (Plugin)",
+      label: "Kit",
       description: "Run Kit with interactive questions in Paseo.",
       icon: "icon.svg",
       command: ["kit", "acp"],
