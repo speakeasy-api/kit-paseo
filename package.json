@@ -6,7 +6,8 @@
     "paseo-plugin.json",
     "OVERVIEW.md",
     "index.server.ts",
-    "icon.svg"
+    "icon.svg",
+    "assets/icon.png"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit"
