@@ -8,7 +8,7 @@ Run [Kit](https://kitagent.dev) in [Paseo](https://paseo.sh) and answer interact
 
 Use Paseo **0.21.1 or later**. Run these commands on the machine that runs the Paseo daemon, as the same user.
 
-First, [install Kit and sign in to a model provider](https://github.com/speakeasy-api/kit#readme). Check that both CLIs are available:
+[Install Kit](https://github.com/speakeasy-api/kit#install). If this user hasn’t configured Kit yet, run `kit init` before signing in to a model provider (for example, `kit auth login openai`). See [Quick start](https://github.com/speakeasy-api/kit#quick-start). Check that both CLIs are available:
 
 ```sh
 kit --version
