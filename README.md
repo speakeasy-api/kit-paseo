@@ -2,7 +2,9 @@
 
 Run [Kit](https://kitagent.dev) in [Paseo](https://paseo.sh) and answer interactive questions directly in the conversation.
 
-## Install from GitHub
+[Watch a 22-second demo](https://raw.githubusercontent.com/speakeasy-api/kit-paseo/main/assets/demo.mp4) · [Marketplace listing](https://paseo.sh/plugins/speakeasy-api/kit-paseo)
+
+## Install from the Paseo marketplace
 
 Use Paseo **0.21.1 or later**. Run these commands on the machine that runs the Paseo daemon, as the same user.
 
@@ -13,10 +15,10 @@ kit --version
 paseo --version
 ```
 
-Install the plugin directly from this repository:
+Install the reviewed version and check its status:
 
 ```sh
-paseo plugin add git:speakeasy-api/kit-paseo
+paseo plugin add speakeasy-api/kit-paseo
 paseo plugin ls kit-paseo
 ```
 
@@ -37,6 +39,12 @@ To try an interactive question, send:
 > Use `ask_user` to ask me to choose between Red and Blue, then repeat my choice.
 
 You should see a choice in the conversation. Select a color and check that Kit replies with your selection.
+
+![Kit asks which accent color to apply in Paseo](assets/question.png)
+
+Reopen the same conversation to continue. In this example, Kit remembers the selected color and Paseo lists the edited file under **Changes**.
+
+![Kit recalls Sea glass and Paseo shows the change to theme.js](assets/changes.png)
 
 ## If Kit doesn't appear
 

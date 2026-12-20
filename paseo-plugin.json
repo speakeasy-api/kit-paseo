@@ -4,5 +4,6 @@
   "requirements": {
     "paseo": ">=0.21.1"
   },
-  "icon": "assets/icon.png"
+  "icon": "assets/icon.png",
+  "media": ["assets/question.png", "assets/demo.mp4", "assets/changes.png"]
 }

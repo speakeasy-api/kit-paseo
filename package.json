@@ -7,7 +7,10 @@
     "OVERVIEW.md",
     "index.server.ts",
     "icon.svg",
-    "assets/icon.png"
+    "assets/icon.png",
+    "assets/question.png",
+    "assets/demo.mp4",
+    "assets/changes.png"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit"
